@@ -1,0 +1,27 @@
+# Large model files
+best_model.pth
+*.pth
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Image datasets (exclude from repository)
+images/
+
+# Output files (optional - uncomment to exclude outputs)
+# predictions.csv
+# loss_curve.png
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
